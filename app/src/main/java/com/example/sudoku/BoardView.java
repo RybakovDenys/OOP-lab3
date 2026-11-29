@@ -76,8 +76,8 @@ public class BoardView extends View {
         }
         float cell = getWidth() / (float) Grid.SIZE;
         int onSurface = color(com.google.android.material.R.attr.colorOnSurface, Color.BLACK);
-        int primary = color(androidx.appcompat.R.attr.colorPrimary, Color.BLUE);
-        int error = color(androidx.appcompat.R.attr.colorError, Color.RED);
+        int primary = color(com.google.android.material.R.attr.colorPrimary, Color.BLUE);
+        int error = color(com.google.android.material.R.attr.colorError, Color.RED);
 
         drawBackgrounds(canvas, cell, primary, error);
         drawGrid(canvas, cell, onSurface);
