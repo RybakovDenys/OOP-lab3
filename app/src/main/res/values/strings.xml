@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sudoku</string>
+
+    <string name="new_game">New game</string>
+    <string name="check">Check</string>
+    <string name="hint">Hint</string>
+    <string name="erase">Erase</string>
+    <string name="language">Language</string>
+    <string name="choose_difficulty">Choose difficulty</string>
+    <string name="choose_language">Choose language</string>
+    <string name="language_system">System default</string>
+    <string name="board_description">Sudoku board</string>
+
+    <string-array name="difficulty_names">
+        <item>Easy</item>
+        <item>Medium</item>
+        <item>Hard</item>
+    </string-array>
+
+    <string name="msg_solved">Congratulations! The puzzle is solved.</string>
+    <string name="msg_no_mistakes">No mistakes so far. Keep going!</string>
+    <string name="msg_select_cell">Select a cell first.</string>
+    <string name="msg_cell_fixed">This cell is part of the puzzle and cannot be changed.</string>
+    <string name="msg_generation_failed">Could not generate a puzzle. Try again.</string>
+    <plurals name="msg_mistakes_found">
+        <item quantity="one">%d cell is incorrect.</item>
+        <item quantity="other">%d cells are incorrect.</item>
+    </plurals>
+</resources>

@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Судоку</string>
+
+    <string name="new_game">Нова гра</string>
+    <string name="check">Перевірити</string>
+    <string name="hint">Підказка</string>
+    <string name="erase">Стерти</string>
+    <string name="language">Мова</string>
+    <string name="choose_difficulty">Оберіть складність</string>
+    <string name="choose_language">Оберіть мову</string>
+    <string name="language_system">Мова системи</string>
+    <string name="board_description">Поле судоку</string>
+
+    <string-array name="difficulty_names">
+        <item>Легко</item>
+        <item>Середньо</item>
+        <item>Складно</item>
+    </string-array>
+
+    <string name="msg_solved">Вітаємо! Головоломку розв\'язано.</string>
+    <string name="msg_no_mistakes">Поки що помилок немає. Так тримати!</string>
+    <string name="msg_select_cell">Спочатку оберіть клітинку.</string>
+    <string name="msg_cell_fixed">Ця клітинка є частиною умови, її не можна змінити.</string>
+    <string name="msg_generation_failed">Не вдалося згенерувати головоломку. Спробуйте ще раз.</string>
+    <plurals name="msg_mistakes_found">
+        <item quantity="one">%d клітинка неправильна.</item>
+        <item quantity="few">%d клітинки неправильні.</item>
+        <item quantity="many">%d клітинок неправильні.</item>
+        <item quantity="other">%d клітинки неправильні.</item>
+    </plurals>
+</resources>
